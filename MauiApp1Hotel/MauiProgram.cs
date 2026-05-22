@@ -13,6 +13,9 @@ namespace MauiApp1Hotel
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                    fonts.AddFont("LifeSavers-Bold.ttf", "LifeSaversBold");
+                    fonts.AddFont("LifeSavers-ExtraBold.ttf", "LifeSaversExtraBold");
+                    fonts.AddFont("LifeSavers-Regular.ttf", "LifeSaversRegular");
                 });
 
 #if DEBUG

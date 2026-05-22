@@ -1,4 +1,6 @@
 ﻿
+using MauiApp1Hotel.Views;
+
 namespace MauiApp1Hotel
 {
 	public partial class App : Application
@@ -7,16 +9,19 @@ namespace MauiApp1Hotel
 		{
 			InitializeComponent();
 
-			MainPage = new AppShell();
+			MainPage = new NavigationPage (new Views.ContratacaoHospedagem());
 		}
 
 		protected override Window CreateWindow(IActivationState? activationState)
 		{
 			var window = base.CreateWindow(activationState);
-			window.Width = 400;
-			window.Height = 600;
-				
-			return window;
-		}
-	}
+			window.Width = 500;
+			window.Height = 800;
+
+            return window;
+
+
+        }
+    }
+	
 }
