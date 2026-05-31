@@ -12,7 +12,7 @@
         <Label Text="CALCULE SUA DIÁRIA"
                FontFamily="LifeSavers-ExtraBold"
                FontSize="50"
-               TextColor="Coral"/>
+               TextColor="CadetBlue"/>
         <Frame Padding="10"
                BackgroundColor="Black">
             <VerticalStackLayout>
@@ -49,11 +49,18 @@
                  
                 </Grid>
 
-                <Label Text="ESCOLHA SUA ACOMODAÇÃO"/>
-                
+                <Label Text="ESCOLHA SUA ACOMODAÇÃO"
+                       TextColor="CadetBlue"
+                       FontSize="Subtitle"/>
+
+
                 <Picker x:Name="pck_quarto"
                         Title="Selecione a sua Acomodação"
                         ItemDisplayBinding="{Binding Descricao}"/>
+                <Button Text="Detalhes das Acomodações"
+                        HorizontalOptions="Fill"
+                        Clicked="Button_Clicked_2"
+                        BackgroundColor="CadetBlue"/>
 
                 <Frame Padding="10" 
                        Margin="10">
@@ -61,7 +68,7 @@
                         
                         <Label Text="PERÍODO DA ESTADIA"
                                FontSize="Subtitle"
-                               TextColor="Coral"/>
+                               TextColor="CadetBlue"/>
                         
                         <HorizontalStackLayout HorizontalOptions="Center">
                             <Label Text="Check-in"/>
@@ -69,18 +76,13 @@
                                         DateSelected="dtpck_checkin_DateSelected"
                                         Format="dd/MM/yyyy"/>
                         </HorizontalStackLayout>
-                        
+
                         <HorizontalStackLayout HorizontalOptions="Center">
                             <Label Text="Check-out"/>
                             <DatePicker x:Name="dtpck_checkout"
                                         Format="dd/MM/yyyy"/>
                         </HorizontalStackLayout>
 
-                        <HorizontalStackLayout HorizontalOptions="Center">
-                           
-                            <Label  Text="Sobre o sistema: Desenvolvedor Paolla Brasil 18/05/2026"/>
-
-                        </HorizontalStackLayout>
 
                     </VerticalStackLayout>
                 </Frame>
@@ -88,8 +90,14 @@
                 <Button Text="Avançar" 
                         HorizontalOptions="Center"
                         Clicked="Button_Clicked"
-                        BackgroundColor="Coral"/>
-
+                        BackgroundColor="CadetBlue"/>
+                
+                <Button Text="Sobre"
+                        HorizontalOptions="End"
+                        Clicked="Button_Clicked_1"
+                        BackgroundColor="CadetBlue"/>
+                
+                
 
             </VerticalStackLayout>
         </Frame>

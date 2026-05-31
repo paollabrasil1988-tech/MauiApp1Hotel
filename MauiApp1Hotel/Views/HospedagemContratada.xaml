@@ -8,22 +8,26 @@
     <VerticalStackLayout VerticalOptions="CenterAndExpand">
 
         <Label Text="{Binding QuartoSelecionado.Descricao}"
-               TextColor="Coral"
+               TextColor="CadetBlue"
                FontFamily="LifeSavers-Bold"
                FontSize="50"
                HorizontalTextAlignment="Center"/>
         <Frame Margin="10">
             <StackLayout  Orientation="Horizontal">
                 <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                    <Label Text="Adultos: "/>
+                    <Label Text="Adultos: "
+                           FontSize="20"/>
                     <Label Text="{Binding QntAdultos}"
-                           TextColor="{StaticResource White}"/>
+                           TextColor="{StaticResource White}"
+                           FontSize="20"/>
                 </HorizontalStackLayout>
 
                 <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                    <Label Text="Crianças: "/>
+                    <Label Text="Crianças: "
+                           FontSize="20"/>
                     <Label Text="{Binding QntCriancas}"
-                            TextColor="{StaticResource White}"/>
+                           TextColor="{StaticResource White}"
+                           FontSize="20"/>
                 </HorizontalStackLayout>
 
             </StackLayout>
@@ -37,26 +41,31 @@
                 <Label Grid.Row="0" Grid.Column="2" Text="Estadia:"/>
 
                 <Label Grid.Row="1" Grid.Column="0" 
-                       Text="{Binding DataCheckin, StringFormat='{}{0:dd/MM/yyyy}'}"/>
+                       Text="{Binding DataCheckin, StringFormat='{}{0:dd/MM/yyyy}'}"
+                       FontSize="20"/>
                 
                 <Label Grid.Row="1" Grid.Column="1"
-                       Text="{Binding DataCheckout, StringFormat='{}{0:dd/MM/yyyy}'}"/>
+                       Text="{Binding DataCheckout, StringFormat='{}{0:dd/MM/yyyy}'}"
+                       FontSize="20"/>
                 <Label Grid.Row="1" Grid.Column="2" 
                        Text="{Binding Estadia}"
-                       TextColor="{StaticResource White}"/>
+                       TextColor="{StaticResource White}"
+                       FontSize="20"/>
             </Grid>
         </Frame>
 
         <Frame Margin="10">
             <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                <Label Text="Valor Total: "/>
-                <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'}"/>
+                <Label Text="Valor Total: "
+                       FontSize="30"/>
+                <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'}"
+                       FontSize="40"/>
                 
            
             </HorizontalStackLayout>
         </Frame>
         <Button Text="Voltar"
-                BackgroundColor="Coral"
+                BackgroundColor="CadetBlue"
                TextColor="Black"
                 HorizontalOptions="Center"
                 Clicked="Button_Clicked"/>

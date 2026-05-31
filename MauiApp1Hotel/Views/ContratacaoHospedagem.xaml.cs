@@ -62,4 +62,14 @@ public partial class ContratacaoHospedagem : ContentPage
         dtpck_checkout.MaximumDate = data_selecionada_checkin.AddMonths(6);
 
     }
+
+    private async void Button_Clicked_1(object sender, EventArgs e)
+    {
+        await Navigation.PushAsync(new Sobre());
+    }
+
+    private async void Button_Clicked_2(object sender, EventArgs e)
+    {
+        await Navigation.PushAsync(new DestalhesQuartos());
+    }
 }

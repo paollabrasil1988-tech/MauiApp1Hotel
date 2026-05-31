@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1Hotel.Views.DestalhesQuartos"
+             BackgroundColor="Black">
+    <ScrollView>
+
+        <VerticalStackLayout Padding="10" Spacing="15">
+
+            <Label Text="Sobre as Acomodações"
+                   FontFamily="LifeSavers-Bold"
+                   FontSize="30"
+                   TextColor="CadetBlue"
+                   VerticalOptions="Center" 
+                   HorizontalOptions="Center" />
+
+            <Frame Padding="15" 
+                   Margin="10"
+                   BackgroundColor="#1C1C1C"
+                   BorderColor="CadetBlue">
+
+                <VerticalStackLayout Spacing="25">
+
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Suíte Master com Varanda" FontFamily="LifeSavers-Bold" FontSize="22" TextColor="Silver" FontAttributes="Bold" />
+                        <Image Source="suite_master_varanda.png" HeightRequest="180" Aspect="AspectFill" HorizontalOptions="Fill" />
+                        <Label Text="O equilíbrio perfeito entre luxo, conforto e uma vista privilegiada. Projetada especialmente para momentos inesquecíveis a dois esta acomodação ampla conta com uma cama king size envolta em enxoval de fios nobres, ar-condicionado silencioso e um frigobar totalmente abastecido.O grande destaque é a charmosa varanda privativa, mobiliada para você relaxar ao ar livre, ler um bom livro ou desfrutar de um brinde sob o pôr do sol. Dispõe também de smart TV, Wi-Fi de alta velocidade e banheiro privativo com amenidades exclusivas" TextColor="White" FontSize="14" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Suíte Master" FontFamily="LifeSavers-Bold" FontSize="22" TextColor="Silver" FontAttributes="Bold" />
+                        <Image Source="suite_master.png" HeightRequest="180" Aspect="AspectFill" HorizontalOptions="Fill" />
+                        <Label Text="O verdadeiro refúgio do luxo e do relaxamento. Esta acomodação oferece uma incrível banheira de hidromassagem privativa integrada ao ambiente, perfeita para relaxar após um longo dia. Conta também com uma cama king size super confortável, ar-condicionado, frigobar abastecido e uma atmosfera intimista e silenciosa, ideal para casais." TextColor="White" FontSize="14" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Suíte Super Luxo" FontFamily="LifeSavers-Bold" FontSize="22" TextColor="Silver" FontAttributes="Bold" />
+                        <Image Source="suite_luxo.png" HeightRequest="180" Aspect="AspectFill" HorizontalOptions="Fill" />
+                        <Label Text="Uma experiência exclusiva de hospedagem que combina espaço generoso e relaxamento. Além de uma sala de estar privativa e cama king size, o banheiro dispõe de uma linda banheira de imersão para momentos de descanso. Um ambiente moderno e ricamente decorado, perfeito para quem busca sofisticação nos mínimos detalhes." TextColor="White" FontSize="14" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Suíte Standard" FontFamily="LifeSavers-Bold" FontSize="22" TextColor="Silver" FontAttributes="Bold" />
+                        <Image Source="suite_standard.png" HeightRequest="180" Aspect="AspectFill" HorizontalOptions="Fill" />
+                        <Label Text="A escolha ideal para quem busca praticidade, economia e o conforto essencial. Esta acomodação oferece uma confortável cama de casal, ambiente climatizado com ar-condicionado, Wi-Fi de alta velocidade e TV. Um espaço funcional, limpo e super aconchegante, perfeito para estadias rápidas ou viajantes individuais e casais dinâmicos." TextColor="White" FontSize="14" />
+                    </VerticalStackLayout>
+
+
+                    <Button Text="Voltar"
+                            HorizontalOptions="Center"
+                            TextColor="Black"
+                            BackgroundColor="CadetBlue"
+                            Clicked="BtnVoltar_Clicked"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
